@@ -1,0 +1,4 @@
+﻿estimate,lift (pp),note
+ITT (assigned),1.0342403129198283,unbiased; effect of running the campaign
+naive exposed vs control,37.633670199706636,biased: exposure is not random
+CACE = ITT / exposure rate,28.699618005843746,effect on those actually exposed
